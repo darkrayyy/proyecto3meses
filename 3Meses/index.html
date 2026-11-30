@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Felices 3 meses mi amor ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    text-align:center;
+    color:white;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    overflow-x:hidden;
+    min-height:100vh;
+}
+
+header{
+    padding:40px 20px;
+}
+
+h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.subtitulo{
+    font-size:1.2rem;
+    margin-bottom:15px;
+}
+
+#contador{
+    font-size:1.6rem;
+    font-weight:bold;
+    margin-top:15px;
+}
+
+.galeria{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:20px;
+}
+
+.galeria div{
+    text-align:center;
+}
+
+.galeria img{
+    width:220px;
+    height:300px;
+    object-fit:cover;
+    border-radius:20px;
+    border:4px solid white;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.galeria img:hover{
+    transform:scale(1.05);
+}
+
+.galeria p{
+    margin-top:10px;
+    font-size:1rem;
+    font-weight:bold;
+}
+
+.mensaje{
+    max-width:800px;
+    margin:30px auto;
+    padding:20px;
+    font-size:1.2rem;
+    line-height:1.8;
+}
+
+.corazon{
+    position:fixed;
+    bottom:-20px;
+    animation:subir 8s linear infinite;
+    pointer-events:none;
+}
+
+@keyframes subir{
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-120vh);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>❤️ Felices 3 meses mi amor ❤️</h1>
+
+<p class="subtitulo">
+Gracias por todos los momentos tan bonitos que hemos compartido.
+</p>
+
+<div id="contador"></div>
+
+</header>
+
+<div class="galeria">
+
+    <div>
+        <img src="img/nora1.jpg" alt="Día en el Retiro">
+        <p>🌳 Día en el Retiro ❤️</p>
+    </div>
+
+    <div>
+        <img src="img/nora2.jpeg" alt="La famosa chaqueta">
+        <p>🧥 La famosa chaqueta ❤️</p>
+    </div>
+
+    <div>
+        <img src="img/nora3.jpeg" alt="Fiestas de Torres">
+        <p>🎆 Fiestas de Torres ❤️</p>
+    </div>
+
+    <div>
+        <img src="img/nora4.jpeg" alt="Fiestas de Velilla">
+        <p>🎡 Fiestas de Velilla ❤️</p>
+    </div>
+
+</div>
+
+<div class="mensaje">
+
+<p>
+Han pasado tres meses desde que empezó esta aventura y sinceramente
+han sido tres meses increíbles.
+
+Gracias por cada abrazo, cada sonrisa, cada conversación hasta tarde
+y por todos los recuerdos que estamos creando juntos.
+
+Desde nuestro día en el Retiro, pasando por la famosa chaqueta,
+las fiestas de Torres y las fiestas de Velilla,
+todos esos momentos se han convertido en recuerdos que guardo con muchísimo cariño.
+
+Espero que esto sea solo el comienzo de muchísimos más momentos contigo.
+
+Te quiero muchísimo, Nora ❤️
+</p>
+
+</div>
+
+<h2 style="margin-top:50px; margin-bottom:50px;">
+❤️ Gracias por estos 92 días juntos ❤️
+</h2>
+
+<script>
+
+let inicio = new Date("2026-08-30");
+
+let hoy = new Date();
+
+let dias = Math.floor(
+(hoy - inicio) / (1000 * 60 * 60 * 24)
+);
+
+document.getElementById("contador").innerHTML =
+"💖 Llevamos " + dias + " días juntos 💖";
+
+function crearCorazon(){
+
+    let corazon = document.createElement("div");
+
+    corazon.className = "corazon";
+
+    corazon.innerHTML = "❤️";
+
+    corazon.style.left = Math.random() * 100 + "vw";
+
+    corazon.style.fontSize =
+    (Math.random() * 25 + 20) + "px";
+
+    document.body.appendChild(corazon);
+
+    setTimeout(function(){
+        corazon.remove();
+    },8000);
+}
+
+setInterval(crearCorazon,300);
+
+</script>
+
+</body>
+</html>
